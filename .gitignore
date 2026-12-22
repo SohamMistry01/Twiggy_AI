@@ -1,3 +1,5 @@
 twiggy_ai_implementation_plan.md
 .env
 /venv
+.neon
+node_modules/
