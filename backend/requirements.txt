@@ -1,0 +1,35 @@
+# --- Web Framework & Server ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-multipart>=0.0.12
+
+# --- Database (Async PostgreSQL for Neon/Supabase) ---
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+psycopg[binary]>=3.2.0
+alembic>=1.14.0
+
+# --- Authentication & Security ---
+pyjwt>=2.9.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.1,<4.3.0
+
+# --- Model Context Protocol (MCP) ---
+mcp>=1.2.0
+
+# --- AI Agent (LangChain & LangGraph) ---
+langgraph>=0.2.50
+langgraph-checkpoint-postgres>=2.0.0
+langchain-core>=0.3.20
+# langchain-google-genai>=2.0.5
+# Uncomment below if you also want Groq or OpenRouter/OpenAI support:
+langchain-groq>=0.2.1
+# langchain-openai>=0.2.10
+
+# --- HTTP Client, Evals & Testing ---
+httpx>=0.28.0
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+python-dotenv>=1.0.1
